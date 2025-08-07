@@ -1,0 +1,42 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "WHATSAPP_BUSINESS_ACCOUNT_ID",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "918888888888",
+              "phone_number_id": "PHONE_NUMBER_ID"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Mike Johnson"
+                },
+                "wa_id": "917654321098"
+              }
+            ],
+            "messages": [
+              {
+                "from": "917654321098",
+                "id": "wamid.1013",
+                "timestamp": "1754506208",
+                "type": "image",
+                "image": {
+                  "caption": "Check out this amazing view!",
+                  "mime_type": "image/jpeg",
+                  "sha256": "IMG_HASH_13_3390",
+                  "id": "IMAGE_ID_13_105"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

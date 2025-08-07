@@ -1,0 +1,42 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "WHATSAPP_BUSINESS_ACCOUNT_ID",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "918888888888",
+              "phone_number_id": "PHONE_NUMBER_ID"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Sarah Wilson"
+                },
+                "wa_id": "918765432109"
+              }
+            ],
+            "messages": [
+              {
+                "from": "918765432109",
+                "id": "wamid.1014",
+                "timestamp": "1754510859",
+                "type": "document",
+                "document": {
+                  "filename": "invoice.pdf",
+                  "mime_type": "application/pdf",
+                  "sha256": "DOC_HASH_14_7855",
+                  "id": "DOC_ID_14_407"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

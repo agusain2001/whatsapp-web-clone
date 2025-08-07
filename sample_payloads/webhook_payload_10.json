@@ -1,0 +1,42 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "WHATSAPP_BUSINESS_ACCOUNT_ID",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "918888888888",
+              "phone_number_id": "PHONE_NUMBER_ID"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Emma Davis"
+                },
+                "wa_id": "916543210987"
+              }
+            ],
+            "messages": [
+              {
+                "from": "916543210987",
+                "id": "wamid.1009",
+                "timestamp": "1754490844",
+                "type": "image",
+                "image": {
+                  "caption": "Check out this amazing view!",
+                  "mime_type": "image/jpeg",
+                  "sha256": "IMG_HASH_9_2617",
+                  "id": "IMAGE_ID_9_244"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

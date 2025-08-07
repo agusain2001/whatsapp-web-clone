@@ -1,0 +1,39 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "WHATSAPP_BUSINESS_ACCOUNT_ID",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "918888888888",
+              "phone_number_id": "PHONE_NUMBER_ID"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Emma Davis"
+                },
+                "wa_id": "916543210987"
+              }
+            ],
+            "messages": [
+              {
+                "from": "916543210987",
+                "id": "wamid.1002",
+                "timestamp": "1754544573",
+                "type": "text",
+                "text": {
+                  "body": "Are you available for a quick call?"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "WHATSAPP_BUSINESS_ACCOUNT_ID",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "918888888888",
+              "phone_number_id": "PHONE_NUMBER_ID"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Alex Chen"
+                },
+                "wa_id": "915432109876"
+              }
+            ],
+            "messages": [
+              {
+                "from": "915432109876",
+                "id": "wamid.1000",
+                "timestamp": "1754545663",
+                "type": "document",
+                "document": {
+                  "filename": "proposal.docx",
+                  "mime_type": "application/pdf",
+                  "sha256": "DOC_HASH_0_8588",
+                  "id": "DOC_ID_0_811"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

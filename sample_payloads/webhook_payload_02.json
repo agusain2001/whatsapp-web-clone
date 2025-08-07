@@ -1,0 +1,39 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "WHATSAPP_BUSINESS_ACCOUNT_ID",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "918888888888",
+              "phone_number_id": "PHONE_NUMBER_ID"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Mike Johnson"
+                },
+                "wa_id": "917654321098"
+              }
+            ],
+            "messages": [
+              {
+                "from": "917654321098",
+                "id": "wamid.1001",
+                "timestamp": "1754544831",
+                "type": "text",
+                "text": {
+                  "body": "Have a great day ahead! \ud83d\ude0a"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

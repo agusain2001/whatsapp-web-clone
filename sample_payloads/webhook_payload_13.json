@@ -1,0 +1,42 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "WHATSAPP_BUSINESS_ACCOUNT_ID",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "918888888888",
+              "phone_number_id": "PHONE_NUMBER_ID"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Sarah Wilson"
+                },
+                "wa_id": "918765432109"
+              }
+            ],
+            "messages": [
+              {
+                "from": "918765432109",
+                "id": "wamid.1012",
+                "timestamp": "1754464903",
+                "type": "image",
+                "image": {
+                  "caption": "Check out this amazing view!",
+                  "mime_type": "image/jpeg",
+                  "sha256": "IMG_HASH_12_1280",
+                  "id": "IMAGE_ID_12_227"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

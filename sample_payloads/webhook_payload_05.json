@@ -1,0 +1,39 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "WHATSAPP_BUSINESS_ACCOUNT_ID",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "918888888888",
+              "phone_number_id": "PHONE_NUMBER_ID"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Mike Johnson"
+                },
+                "wa_id": "917654321098"
+              }
+            ],
+            "messages": [
+              {
+                "from": "917654321098",
+                "id": "wamid.1004",
+                "timestamp": "1754534679",
+                "type": "text",
+                "text": {
+                  "body": "Please send me the updated documents"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}
